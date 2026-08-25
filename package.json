@@ -1,0 +1,37 @@
+{
+  "name": "tool-librarian",
+  "version": "1.0.0",
+  "description": "Install the Tool Librarian skill for Claude. Keeps a curated library of tools you have vetted and recommends from your own picks first.",
+  "keywords": [
+    "claude",
+    "claude-skill",
+    "claude-code",
+    "bookmarks",
+    "tools",
+    "curation",
+    "knowledge-management",
+    "productivity"
+  ],
+  "author": "Zain Hasan",
+  "license": "MIT",
+  "bin": {
+    "tool-librarian": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "skills/tool-librarian.skill",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jainulabudeenm/tool-librarian.git"
+  },
+  "homepage": "https://github.com/jainulabudeenm/tool-librarian#readme",
+  "bugs": {
+    "url": "https://github.com/jainulabudeenm/tool-librarian/issues"
+  }
+}

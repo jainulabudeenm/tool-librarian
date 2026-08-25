@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tool-librarian",
+  "description": "A librarian for the tools you keep forgetting you already found.",
+  "owner": {
+    "name": "Zain",
+    "url": "https://github.com/jainulabudeenm"
+  },
+  "plugins": [
+    {
+      "name": "tool-librarian",
+      "description": "Captures tools into a vibe-clustered library and answers what to use for X from your own vetted picks.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
