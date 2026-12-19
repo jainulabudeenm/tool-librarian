@@ -1,6 +1,6 @@
 {
   "name": "tool-librarian",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Install the Tool Librarian skill for Claude. Keeps a curated library of tools you have vetted and recommends from your own picks first.",
   "keywords": [
     "claude",
@@ -19,7 +19,7 @@
   },
   "files": [
     "bin/",
-    "skills/tool-librarian.skill",
+    "skills/",
     "README.md",
     "LICENSE"
   ],

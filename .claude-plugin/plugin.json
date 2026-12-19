@@ -1,6 +1,6 @@
 {
   "name": "tool-librarian",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Keeps a curated library of the tools you have actually vetted, clustered by the mode you are in when you reach for them, and recommends from your own picks before anything else.",
   "author": {
     "name": "Zain",
